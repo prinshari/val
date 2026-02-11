@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Invitation 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+        h1 {
+            color: #d63384;
+        }
+        .buttons {
+            margin: 20px 0;
+        }
+        button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+        #invitation {
+            display: none;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        #no-message {
+            display: none;
+            color: #ff4500;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Valentine on February 14, 2026?</h1>
+    <p>A special surprise awaits... but only if you say yes! 😉</p>
+    
+    <div class="buttons">
+        <button id="yes-btn">Yes! 💖</button>
+        <button id="no-btn">No</button>
+    </div>
+    
+    <div id="no-message">
+        <p>Are you sure? Think about it again... maybe reconsider? 😏</p>
+        <button id="try-again-btn">Try Again</button>
+    </div>
+    
+    <div id="invitation">
+        <h2>Yay! Here's the Plan:</h2>
+        <p>Wear something white to match the theme of love and new beginnings. We'll meet at Robinsons Manila, where we'll watch the movie <em>The Loved One</em> (a twisty tale of love and Hollywood!). Afterward, we'll enjoy a romantic dinner together. Can't wait! ❤️</p>
+        <p>See you then, my love!</p>
+    </div>
+
+    <script>
+        const yesBtn = document.getElementById('yes-btn');
+        const noBtn = document.getElementById('no-btn');
+        const tryAgainBtn = document.getElementById('try-again-btn');
+        const noMessage = document.getElementById('no-message');
+        const invitation = document.getElementById('invitation');
+
+        yesBtn.addEventListener('click', () => {
+            noMessage.style.display = 'none';
+            invitation.style.display = 'block';
+            yesBtn.style.display = 'none';
+            noBtn.style.display = 'none';
+        });
+
+        noBtn.addEventListener('click', () => {
+            noMessage.style.display = 'block';
+            invitation.style.display = 'none';
+        });
+
+        tryAgainBtn.addEventListener('click', () => {
+            noMessage.style.display = 'none';
+            invitation.style.display = 'none';
+            yesBtn.style.display = 'inline-block';
+            noBtn.style.display = 'inline-block';
+        });
+    </script>
+</body>
+</html>
